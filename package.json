@@ -1,6 +1,6 @@
 {
   "name": "@zeing/ipc",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Lightweight TCP-based RPC IPC library for Bun",
   "author": "zeing <zeing@outlook.com>",
   "license": "MIT",
@@ -17,7 +17,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "rm -rf ./dist && bun build ./src/index.ts --outdir ./dist --target bun && tsc",
+    "build": "bun run build.ts",
     "test": "bun test",
     "prepublishOnly": "bun run build",
     "release": "bun run build && bun publish --access public",
@@ -25,12 +25,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zeing/zeing-ipc.git"
+    "url": "git+https://github.com/zeing/ipc.git"
   },
   "bugs": {
-    "url": "https://github.com/zeing/zeing-ipc/issues"
+    "url": "https://github.com/zeing/ipc/issues"
   },
-  "homepage": "https://github.com/zeing/zeing-ipc#readme",
+  "homepage": "https://github.com/zeing/ipc#readme",
   "dependencies": {
     "msgpackr": "^1.11.9"
   },
