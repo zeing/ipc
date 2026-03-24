@@ -4,13 +4,14 @@ const result = await build({
   entrypoints: ["./src/index.ts"],
   outdir: "dist",
   target: "bun",
+  format: "esm",
   minify: {
     whitespace: true,
     identifiers: true,
     syntax: true,
   },
   sourcemap: true,
-  bytecode: true,
+  drop: ["console"],
 });
 
 if (!result.success) {
