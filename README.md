@@ -2,6 +2,8 @@
 
 Lightweight TCP-based RPC IPC library for Bun. Uses [msgpackr](https://github.com/kriszyp/msgpackr) for fast binary serialization.
 
+> **Note:** This is built for personal use. I don't guarantee it will work for your project.
+
 ## Requirements
 
 - [Bun](https://bun.sh) runtime

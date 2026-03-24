@@ -1,6 +1,6 @@
 {
   "name": "@zeing/ipc",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Lightweight TCP-based RPC IPC library for Bun",
   "author": "zeing <zeing@outlook.com>",
   "license": "MIT",
